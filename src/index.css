@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Amiri", serif;
+  --font-display: "Reem Kufi", sans-serif;
+}
+
+@layer base {
+  body { font-size: 1.125rem; line-height: 1.9; }
+  h1, h2, h3 { font-family: var(--font-display); }
+}
