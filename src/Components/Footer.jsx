@@ -7,7 +7,7 @@ function Footer() {
     <div className="grid gap-10 md:grid-cols-3">
 
       <div>
-        <img src="/logo.png" alt="رواسي" className="h-16 w-auto" />
+        <img src="./images/logo.png" alt="رواسي" className="h-16 w-auto" />
         <p className="mt-4 leading-relaxed text-[#F5EFE6]/75">
           شركة عقارية خليجية تقدّم الأمان والاستقرار والفخامة.
         </p>
