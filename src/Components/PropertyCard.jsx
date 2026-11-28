@@ -5,7 +5,7 @@ function PropertyCard({ title, location, price, beds, baths, tag , image}) {
         <div className="overflow-hidden rounded-xl border border-[#B8913F]/30 bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
             <div className="relative h-56 bg-linear-to-br from-[#12302B] to-[#2A5A50]">
                 <img src={image} alt={title} className="h-full w-full object-cover" />
-                <span className={`absolute top-4 right-4 rounded px-3 py-1 text-sm font-bold ${tag === "للبيع" ? "bg-[#B8913F] text-[#12302B] " : "bg-[#A0522D] text-[#FFFFFF]"}`}>
+                <span className={`absolute top-4 right-4 rounded px-3 py-1 text-sm font-bold ${tag === "للبيع" ? "bg-[#B8913F] text-[#12302B] " : "bg-[#FFFFFF] text-[#A0522D]"}`}>
                     {tag}
                 </span>
             </div>

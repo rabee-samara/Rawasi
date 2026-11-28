@@ -27,7 +27,9 @@ function Footer() {
         <h3 className="font-bold text-[#B8913F]">تواصل معنا</h3>
         <ul className="mt-4 space-y-2 text-[#F5EFE6]/75">
           <li>دبي، الإمارات العربية المتحدة</li>
-          <li>+971 50 785 0904</li>
+          <li dir="ltr" className="text-lg font-bold  rtl:text-right">
+            +971 50 785 0904
+          </li>
           <li>info@rawasi.com</li>
         </ul>
       </div>

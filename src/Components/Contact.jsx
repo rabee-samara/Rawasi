@@ -18,7 +18,9 @@ function Contact() {
         </div>
         <div>
           <h3 className="font-bold text-[#12302B]">الهاتف</h3>
-          <p className="mt-1 text-[#5E625D]">+971 50 785 0904</p>
+          <p dir="ltr" className="mt-1 text-[#5E625D] rtl:text-right">
+            +971 50 785 0904
+          </p>
         </div>
         <div>
           <h3 className="font-bold text-[#12302B]">البريد الإلكتروني</h3>

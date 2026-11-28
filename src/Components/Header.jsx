@@ -10,7 +10,7 @@ const NAV_LINKS = [
 
 function Header() {
     return (
-        <header className="sticky top-0 z-50 flex items-center justify-between px-6 py-2 bg-[#12302B]/80 backdrop-blur-md text-[#F5EFE6] border-b border-[#B8913F]/40">
+        <header className="fixed w-full top-0 z-50 flex items-center justify-between px-6 py-2 bg-[#12302B]/80 backdrop-blur-md text-[#F5EFE6] border-b border-[#B8913F]/40">
             <a href="#home">
                 <img src="./images/logo.png" alt="رواسي - Rawasi Luxury Real Estate" className="h-14 w-auto md:h-16"/>
             </a>
